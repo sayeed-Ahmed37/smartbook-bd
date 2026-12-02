@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartBook BD — আপনার প্রয়োজনীয় ডিজিটাল বই এক জায়গায়।">
+  <title>SmartBook BD | Digital Book Store</title>
+  <style>
+    :root{--navy:#102a43;--blue:#176b87;--gold:#e6b655;--ink:#243b53;--muted:#627d98;--paper:#f5f8fb;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+    a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 16px #102a4320}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+    .brand{font-weight:850;font-size:1.25rem;letter-spacing:.2px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;font-size:.95rem}nav a{opacity:.9}nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(120deg,#102a43,#176b87);color:white;padding:76px 0 68px}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:35px;align-items:center}
+    .eyebrow{color:var(--gold);font-weight:750;letter-spacing:1.5px;font-size:.85rem}
+    h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.2;margin:12px 0}
+    .hero p{max-width:650px;color:#e3edf4;font-size:1.08rem}
+    .btn{display:inline-block;border:0;border-radius:9px;padding:12px 20px;font-weight:750;cursor:pointer;background:var(--gold);color:#172b3a;margin:8px 8px 0 0}
+    .btn.secondary{background:white;color:var(--navy)}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:18px;padding:28px;text-align:center}
+    .book-icon{font-size:5rem;line-height:1.2}.hero-card strong{display:block;font-size:1.3rem;margin-top:10px}
+    section{padding:54px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{color:var(--navy);font-size:2rem;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .category{background:white;padding:20px;border-radius:13px;text-align:center;box-shadow:0 5px 20px #102a430c;font-weight:700}
+    .category span{display:block;font-size:1.8rem;margin-bottom:5px}
+    .books{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .book{background:white;border-radius:15px;overflow:hidden;box-shadow:0 7px 25px #102a4310;display:flex;flex-direction:column}
+    .cover{height:185px;background:linear-gradient(135deg,#dcecf2,#f8eacb);display:grid;place-items:center;font-size:3.6rem;color:var(--navy)}
+    .book-body{padding:19px;display:flex;flex-direction:column;flex:1}
+    .tag{font-size:.78rem;color:var(--blue);font-weight:800}
+    .book h3{margin:7px 0;color:var(--navy);font-size:1.12rem;line-height:1.45}
+    .book p{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+    .price{font-weight:850;color:#137547;font-size:1.1rem;margin-top:auto}
+    .book .btn{width:100%;text-align:center;margin:12px 0 0}
+    .notice{background:#fff8e8;border-left:4px solid var(--gold);padding:15px 18px;border-radius:8px;color:#66512b;margin-top:24px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .step{background:white;border-radius:13px;padding:22px;text-align:center}
+    .step b{display:grid;place-items:center;margin:0 auto 12px;width:40px;height:40px;border-radius:50%;background:var(--navy);color:white}
+    .contact{background:#e8f1f5;text-align:center}
+    footer{background:var(--navy);color:#d9e5ec;text-align:center;padding:25px 0;font-size:.9rem}
+    @media(max-width:760px){nav{gap:12px;font-size:.82rem}.hero-grid{grid-template-columns:1fr}.hero{padding:52px 0}.hero-card{display:none}.categories{grid-template-columns:repeat(2,1fr)}.books{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+    @media(max-width:420px){.nav{align-items:flex-start;flex-direction:column}nav{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">SmartBook <span>BD</span></a>
+    <nav><a href="#home">হোম</a><a href="#books">বইসমূহ</a><a href="#how">অর্ডার পদ্ধতি</a><a href="#contact">যোগাযোগ</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">KNOWLEDGE AT YOUR FINGERTIPS</div>
+        <h1>জ্ঞান অর্জন হোক<br>আরও সহজ ও আনন্দময়</h1>
+        <p>SmartBook BD-তে খুঁজে নিন আপনার পছন্দের ডিজিটাল বই। বই নির্বাচন করুন, অর্ডার দিন এবং পেমেন্ট যাচাইয়ের পর PDF সংগ্রহ করুন।</p>
+        <a class="btn" href="#books">বই দেখুন</a>
+        <a class="btn secondary" href="#contact">যোগাযোগ করুন</a>
+      </div>
+      <div class="hero-card"><div class="book-icon">📚</div><strong>আপনার ডিজিটাল বুকস্টোর</strong><span>Read • Learn • Grow</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>বইয়ের ক্যাটাগরি</h2><p>আপনার প্রয়োজন অনুযায়ী বই বেছে নিন</p></div>
+      <div class="categories">
+        <div class="category"><span>🎓</span>শিক্ষা ও ক্যারিয়ার</div>
+        <div class="category"><span>👨‍👩‍👧</span>প্যারেন্টিং</div>
+        <div class="category"><span>🌙</span>ইসলামিক বই</div>
+        <div class="category"><span>💡</span>দক্ষতা উন্নয়ন</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <div class="section-head"><h2>জনপ্রিয় PDF বই</h2><p>নিচের বইটি নমুনা হিসেবে যোগ করা হয়েছে—মূল্য ও অর্ডার লিংক প্রকাশের আগে আপডেট করুন।</p></div>
+      <div class="books">
+        <article class="book">
+          <div class="cover">👨‍👩‍👧‍👦</div>
+          <div class="book-body">
+            <span class="tag">PARENTING</span>
+            <h3>প্যারেন্টিং: এই আধুনিক যুগে আমার সন্তানকে কিভাবে মানুষ করবো</h3>
+            <p>সন্তান লালন-পালন ও অভিভাবকত্ব বিষয়ে একটি ডিজিটাল বই।</p>
+            <div class="price">মূল্য: ২০ টাকা থেকে</div>
+            <a class="btn order-link" href="#contact" data-book="প্যারেন্টিং PDF বই">অর্ডার করুন</a>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover">📘</div>
+          <div class="book-body">
+            <span class="tag">NEW ARRIVAL</span>
+            <h3>আপনার পরবর্তী বই এখানে যোগ করুন</h3>
+            <p>বইয়ের নাম, সংক্ষিপ্ত বিবরণ এবং মূল্য এখানে পরিবর্তন করুন।</p>
+            <div class="price">মূল্য: [মূল্য লিখুন]</div>
+            <a class="btn order-link" href="#contact" data-book="নতুন PDF বই">অর্ডার করুন</a>
+          </div>
+        </article>
+        <article class="book">
+          <div class="cover">📗</div>
+          <div class="book-body">
+            <span class="tag">BEST SELLER</span>
+            <h3>আপনার তৃতীয় বই এখানে যোগ করুন</h3>
+            <p>শুধু বিক্রির অনুমতি বা প্রয়োজনীয় কপিরাইট থাকা PDF প্রকাশ করুন।</p>
+            <div class="price">মূল্য: [মূল্য লিখুন]</div>
+            <a class="btn order-link" href="#contact" data-book="তৃতীয় PDF বই">অর্ডার করুন</a>
+          </div>
+        </article>
+      </div>
+      <div class="notice">নোট: এই ওয়েবসাইটটি প্রাথমিক সংস্করণ। বইয়ের মূল্য, বইয়ের তথ্য এবং আপনার Messenger/WhatsApp লিংক বসানোর পর কাস্টমারদের সঙ্গে শেয়ার করুন।</div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head"><h2>যেভাবে অর্ডার করবেন</h2><p>সহজ তিনটি ধাপে আপনার পছন্দের বই সংগ্রহ করুন</p></div>
+      <div class="steps">
+        <div class="step"><b>১</b><strong>বই নির্বাচন</strong><p>পছন্দের PDF বইটি বেছে নিন।</p></div>
+        <div class="step"><b>২</b><strong>অর্ডার ও পেমেন্ট</strong><p>Messenger-এ অর্ডার করে পেমেন্টের নির্দেশনা নিন।</p></div>
+        <div class="step"><b>৩</b><strong>PDF সংগ্রহ</strong><p>পেমেন্ট যাচাইয়ের পর আপনার PDF সংগ্রহ করুন।</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head"><h2>আমাদের সঙ্গে যোগাযোগ করুন</h2><p>বই অর্ডার বা বিস্তারিত জানতে মেসেজ করুন।</p></div>
+      <a class="btn" id="messenger" href="https://m.me/" target="_blank" rel="noopener">Facebook Messenger</a>
+      <a class="btn secondary" id="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook Page</a>
+      <p style="font-size:.95rem;color:#243b53;margin-top:18px"><strong>পেমেন্ট:</strong> বিকাশ / রকেট<br><strong>নম্বর:</strong> 01825554690<br><strong>PDF বইয়ের মূল্য:</strong> ২০ টাকা থেকে</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> SmartBook BD. All rights reserved.<br>Knowledge at Your Fingertips.</div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Replace the links below with your own Facebook Page and Messenger links.
+  const MESSENGER_LINK = "https://m.me/61596784482132";
+  const FACEBOOK_PAGE_LINK = "https://www.facebook.com/profile.php?id=61596784482132";
+  document.getElementById('messenger').href = MESSENGER_LINK;
+  document.getElementById('facebook').href = FACEBOOK_PAGE_LINK;
+  document.querySelectorAll('.order-link').forEach(btn => {
+    btn.href = MESSENGER_LINK;
+    btn.target = "_blank";
+    btn.rel = "noopener";
+    btn.addEventListener('click', () => {});
+  });
+</script>
+</body>
+</html>
